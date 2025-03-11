@@ -152,6 +152,8 @@ Using these modifiers:
 
 This feature helps you create cleaner output, especially when generating HTML with proper indentation in templates but needing compact output for production.
 
+See the [Whitespace Control](Whitespace-Control) wiki page for more detailed examples and best practices.
+
 ## Compatibility
 
 This implementation aims to be compatible with Twig PHP version 3.x syntax and features. While we strive for full compatibility, there may be some minor differences due to the nature of the Go language compared to PHP.
@@ -163,4 +165,7 @@ When using Twig or any template engine:
 - Never allow untrusted users to modify or create templates directly
 - Be cautious with user-provided variables in templates
 - Consider using the HTML escaping filters (`escape` or `e`) for user-provided content
-- In sandbox mode (if implementing custom functions/filters), carefully validate inputs
+- Use sandbox mode when including templates from potentially untrusted sources
+- In sandbox mode, carefully configure security policies to restrict dangerous operations
+
+See the [Sandbox Mode](Sandbox-Mode) wiki page for more information on secure template evaluation.
