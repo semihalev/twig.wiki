@@ -1,6 +1,6 @@
 # Twig for Go
 
-\![Twig Logo](https://raw.githubusercontent.com/semihalev/twig/master/twig.svg)
+[Twig Logo](https://raw.githubusercontent.com/semihalev/twig/master/twig.svg)
 
 A fast, memory-efficient Twig template engine implementation for Go.
 Provides full support for the Twig template language in a Go-native way.
